@@ -1,0 +1,5 @@
+# Copiá este archivo a .dev.vars para desarrollo local (no commitear .dev.vars)
+PANEL_PASSWORD=dev-password-cambiar
+ZERNIO_API_KEY=zernio-mock-key
+ZERNIO_WEBHOOK_SECRET=webhook-dev-secret
+AI_API_KEY=ai-stub-not-used

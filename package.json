@@ -1,0 +1,38 @@
+{
+  "name": "ig-inbox-panel",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Panel privado de inbox Instagram + contenido (Zernio + Cloudflare Workers)",
+  "type": "module",
+  "scripts": {
+    "dev": "npm run build:client && wrangler dev",
+    "dev:client": "vite",
+    "build:client": "vite build",
+    "build": "npm run build:client",
+    "test": "vitest run",
+    "db:migrate:local": "wrangler d1 migrations apply ig-inbox-db --local",
+    "cf-typegen": "wrangler types"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://origin.cursor.com/git/lucio-016r7/tmp-308f2fcff90b2866.git"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "hono": "^5.0.3"
+  },
+  "devDependencies": {
+    "@cloudflare/vitest-pool-workers": "^0.23.0",
+    "@cloudflare/workers-types": "^5.20261217.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4",
+    "vitest": "^4.1.12",
+    "wrangler": "^4.176.0"
+  }
+}
