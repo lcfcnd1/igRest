@@ -34,8 +34,8 @@ flowchart LR
 
 ## Cómo correr en local
 
-1. Clonar el repo (Origin, privado):  
-   `https://origin.cursor.com/git/lucio-016r7/tmp-308f2fcff90b2866.git`
+1. Clonar el repo:  
+   `https://github.com/lcfcnd1/igRest.git`
 
 2. `npm install`
 
@@ -110,9 +110,8 @@ Valores típicos del plan **Free** (verificar en [documentación actual](https:/
 - IA (`ai/stub.ts`); no usa `AI_API_KEY`.
 - Datos iniciales en D1 son de ejemplo neutros; no hay sync histórica del inbox real.
 
-## Ubicación del repo
+## Repositorio
 
-- **Origin (privado, draft):** `https://origin.cursor.com/git/lucio-016r7/tmp-308f2fcff90b2866.git`
-- **Copia local en el agente:** `/agent/repos/tmp-308f2fcff90b2866`
+- **GitHub:** https://github.com/lcfcnd1/igRest
 
-No se publicó en GitHub ni se desplegó en Cloudflare, según lo pedido.
+El despliegue en Cloudflare queda fuera de esta versión inicial.
